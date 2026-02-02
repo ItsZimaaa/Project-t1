@@ -1,5 +1,3 @@
-Here is the complete, professionally formatted README.md file for your project. It’s written in standard Markdown, so you can copy and paste this directly into a file named README.md in your project's root folder.
-
 🌿 Pattern Brands | Premium Web Interface
 A sophisticated, high-end landing page built with React, Tailwind CSS v4, and Framer Motion. This project features a data-driven architecture, organic color palettes, and fluid motion design to create a premium brand experience.
 
